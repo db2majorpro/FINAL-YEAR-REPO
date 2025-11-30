@@ -1,0 +1,135 @@
+Delivered-To: db2majorpro@gmail.com
+Received: by 2002:a17:504:465a:b0:1dce:47c5:4ee2 with SMTP id d26csp3877780njg;
+        Wed, 26 Nov 2025 23:11:23 -0800 (PST)
+X-Received: by 2002:a05:6602:148b:b0:940:d833:a83d with SMTP id ca18e2360f4ac-94947901c9cmr2001850839f.1.1764227482857;
+        Wed, 26 Nov 2025 23:11:22 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1764227482; cv=none;
+        d=google.com; s=arc-20240605;
+        b=bJpiOlrImEV2JvQ0JmO/wPi7TyV8NJBeyhlCPqtZmvpwp143ZvC0HrX32xjNFwCFmc
+         VGCxpQHKENob/6GBK/16eoPeh0kQlkJq6kFqrzNp/P4JKqbs/2Fy6cbjrOXZMwunioqL
+         lflfsEm9FCxxbHgXlIcD26OGdhqwFcg8VW6Ok9YyWzUsAl/e7+nfrTaghVsSALqUFf4k
+         2TovO5P004B0M0b0wK8E9biPYmVKQrVc1UF7DiB6mEoNTo8TgPy/o4dw6B6nyDINXMP9
+         raQdYj9nnpQ9Td68JGzP9heNPbfK09nc1Tm6JQudgPCMHx78IU4jSEl/vldCMvc/W2Dq
+         M9Yg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:from:subject:date:message-id:mime-version:dkim-signature;
+        bh=Cn+boiWKw2CRuPy7YuJ+yRI+nD2r+mchPXrxQaMgJJI=;
+        fh=EpDK1WlEkkv9gLPLDuU/sGoInoh7gu1G5XTRJcAwFEY=;
+        b=UyroNMN786ls5IRe8trDGqZVlNhkUXkuRHzebaNSLqVUm5qNh5MOV10/fjiKzsIC31
+         ZRl+xldcbTSWukDrz+9xOI5zrCsr0EqoDgeZlcD576tv8y9mVQsjkJJtXILFq2UfXVyq
+         TL1t2yhZjwYfIWJGSSRuNfn975GAgNICetKMpVf6B0+T9cVTfJXOuSa4wxPS/G14chgE
+         M9zlvf3Nb44hOrN7kGx9wPx1ywl6AdgVaZdcQFxMGJxiogW0ITg281F3Wz9yaij4JNog
+         G4Q9UGCBTdaMGBeZvDTega1TknqrxAYls9PueRSfzl9sZC+wijM1q2JbzOV2hLXILzsM
+         OesA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@acropolis.in header.s=google header.b=Kb1oOk0M;
+       spf=pass (google.com: domain of icih@acropolis.in designates 209.85.220.69 as permitted sender) smtp.mailfrom=icih@acropolis.in;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=acropolis.in;
+       dara=pass header.i=@gmail.com
+Return-Path: <icih@acropolis.in>
+Received: from mail-sor-f69.google.com (mail-sor-f69.google.com. [209.85.220.69])
+        by mx.google.com with SMTPS id ca18e2360f4ac-9498fbcfce1sor14539039f.2.2025.11.26.23.11.22
+        for <db2majorpro@gmail.com>
+        (Google Transport Security);
+        Wed, 26 Nov 2025 23:11:22 -0800 (PST)
+Received-SPF: pass (google.com: domain of icih@acropolis.in designates 209.85.220.69 as permitted sender) client-ip=209.85.220.69;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@acropolis.in header.s=google header.b=Kb1oOk0M;
+       spf=pass (google.com: domain of icih@acropolis.in designates 209.85.220.69 as permitted sender) smtp.mailfrom=icih@acropolis.in;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=acropolis.in;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=acropolis.in; s=google; t=1764227482; x=1764832282; dara=google.com;
+        h=to:from:subject:date:message-id:mime-version:from:to:cc:subject
+         :date:message-id:reply-to;
+        bh=Cn+boiWKw2CRuPy7YuJ+yRI+nD2r+mchPXrxQaMgJJI=;
+        b=Kb1oOk0M9063mzbjA9JV2TZ+mjo/LR4T0MvLVB/m2849dExnDHac7XFT2e4FcKIGL9
+         rQZU6ChdW5i2OnV6zxSgQJgA7YuimOORKGKu+QR/tMODLP4ISS6Ihumrc/iYnpiTQ0eE
+         k8uy2Jjf72ANoYa5xpQoqHkAjToi4ewkpK1gs=
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1764227482; x=1764832282;
+        h=to:from:subject:date:message-id:mime-version:x-gm-message-state
+         :from:to:cc:subject:date:message-id:reply-to;
+        bh=Cn+boiWKw2CRuPy7YuJ+yRI+nD2r+mchPXrxQaMgJJI=;
+        b=Qxpc1gUXftqu+C4K5KWHpqFRJCZOtoRsn9lAtOZgxjkHrIuI40oAzReWcjg5oOBHVU
+         duPOkF3YSPhkstkltOVo0yXYuWRWg0gnJPwTd1QAEqAXpVQGxGDZRfuVsU7m07hG1tCg
+         mQqMsCaw7fwjwSUtMiutLKif3eLP6bDSJlrAH/IxBuFbeACbKYssto+BQzp66iikgRg/
+         9x8VpyEZYoVnt+v3Pr4gL/EOnX5UdYkT0s4O9xs4IgpdpsY+NLTAJ90yfDzMyrRDVqxn
+         VWiD28RcAVfp+t9rvLwEL8/LGgvtFQ8+Km+J1pm479A6Ux6kN39HVpZG8N63siOz6iOG
+         wXIA==
+X-Gm-Message-State: AOJu0Yw4i4zBiL+QXa3tTtgMYL9zertWJw96BtUU8tc67BJjAR6YBM6a
+	2cuhDOoLUVUMv17hUgEch6DyXTX9wDWFqyf+QoIE/DuMfIWm6SUk7CWxUA9AJ/EoeX6P1fRVnQ+
+	nonSQOisGrPgE+ah1cWWw
+X-Google-Smtp-Source: AGHT+IGsX+6c94L2h0ARMllibWku85HVzGarzdzS2AroTYoJgdt0tqNgUxQZl1BVp1doPrrnGxEGy7CXrQ==
+MIME-Version: 1.0
+X-Received: by 2002:a92:cda8:0:b0:434:96ea:ca18 with SMTP id
+ e9e14a558f8ab-435b910d01amr186952585ab.16.1764227482431; Wed, 26 Nov 2025
+ 23:11:22 -0800 (PST)
+Message-ID: <autogen-java-bd34ac1c-7bad-4d81-8b1e-e367e76e58b3@google.com>
+Date: Thu, 27 Nov 2025 07:11:22 +0000
+Subject: =?UTF-8?Q?Certificate_of_Participation_=E2=80=93_ICIH_2025?=
+From: icih@acropolis.in
+To: db2majorpro@gmail.com
+Content-Type: multipart/alternative; boundary="00000000000064c4ce06448e3841"
+
+--00000000000064c4ce06448e3841
+Content-Type: text/plain; charset="UTF-8"; format=flowed; delsp=yes
+
+Dear SHAIK SHAKEER AHAMAD,
+
+Warm greetings from the Organizing Committee of the 2025 IEEE International  
+Conference on Innovate for Humanitarian: Tech Solutions for Global  
+Challenges (ICIH)!
+
+We sincerely appreciate your active participation as a Presenting Author at  
+ICIH 2025. Your contribution has significantly enriched the exchange of  
+ideas and knowledge that this conference aims to promote.
+
+Paper Details:
+Paper ID: 341
+Paper Title: HybridBERT and Metadata Deep Learning Model for Twitter Bot  
+Detection"
+
+As a token of appreciation for your valuable contribution to the  
+conference, we are delighted to share your Certificate of Participation.  
+Please download it from the link below:
+
+Download Certificate
+
+We look forward to your continued engagement in future editions of ICIH and  
+other academic and research initiatives.
+
+Warm regards,
+Organizing Committee, ICIH 2025
+Acropolis Institute of Technology & Research, Indore
+
+
+--00000000000064c4ce06448e3841
+Content-Type: text/html; charset="UTF-8"
+
+
+  <p>Dear <b>SHAIK SHAKEER AHAMAD</b>,</p>
+
+  <p>Warm greetings from the <b>Organizing Committee of the 2025 IEEE International Conference on Innovate for Humanitarian: Tech Solutions for Global Challenges (ICIH)</b>!</p>
+
+  <p>We sincerely appreciate your active participation as a <b>Presenting Author</b> at <b>ICIH 2025</b>. Your contribution has significantly enriched the exchange of ideas and knowledge that this conference aims to promote.</p>
+
+  <p><b>Paper Details:</b><br>
+  <b>Paper ID:</b> 341<br>
+  <b>Paper Title:</b> HybridBERT and Metadata Deep Learning Model for Twitter Bot Detection"</p>
+
+  <p>As a token of appreciation for your valuable contribution to the conference, we are delighted to share your <b>Certificate of Participation</b>. Please download it from the link below:</p>
+
+  <p>
+    <a href="https://drive.google.com/file/d/1pNmTY7FdKvDxXhNK84tQkgugi308vFY8/view?usp=drivesdk" target="_blank"><b>Download Certificate</b></a>
+  </p>
+
+  <p>We look forward to your continued engagement in future editions of ICIH and other academic and research initiatives.</p>
+
+  <p>Warm regards,<br>
+  <b>Organizing Committee, ICIH 2025</b><br>
+  Acropolis Institute of Technology & Research, Indore<br>
+  </p>
+
+--00000000000064c4ce06448e3841--
